@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+.main-bg {
+  background-color: #690cb0;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 400px;
+  border-radius: 12px;
+}
+.heading1{
+    font-weight: bold;
+    color: black;
+
+}
+.heading {
+  color: #690cb0;
+  font-weight: bold;
+}
+
+.clock-img {
+  width: 40px;
+}
+
+.timer-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #3e4c59;
+}
+
+.quote-text {
+  background-color: #f3eaff;
+  padding: 12px;
+  border-radius: 8px;
+  color: #323f4b;
+  border: 1px solid #9aa5b1;
+}
+
+textarea {
+  border: 1px solid #9aa5b1;
+}
+
+.result-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3e4c59;
+}
